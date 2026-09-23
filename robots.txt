@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zrkdb.cn/sitemap.xml
